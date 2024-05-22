@@ -1,4 +1,4 @@
-# Gym App
+# Proyecto Gym App (Mobile)
 
 En esta wiki se documentará todo lo relacionado con la versión móvil de la app.
 
