@@ -1,14 +1,12 @@
 
-Modelo No Relacional
+## Modelo No Relacional
 
 Dado el tamaño del diagrama, se provee un link a Figma con el mismo y un link a un drive con todos los diagramas donde se puede encontrar también.
-
-
 La DB de gymApp Firebase se basa en un conjunto de colecciones en las que se encuentran:
 EXERCISES, MEALS, PLANES, PLANES COMPRADOS, ROLES, ROUTINES, USERS
 
 Campos utilizados en cada colección:
-EXERCISES:
+### EXERCISES:
 caloriesBurned
 description
 duration
@@ -20,27 +18,27 @@ title
 type
 videoUrl
 
-MEALS:
+### MEALS:
 id
 name
 
-PLANES:
+### PLANES:
 descripcion
 imagen
 nombre
 precio
 
-PLANES COMPRADOS:
+### PLANES COMPRADOS:
 nombre
 planId
 precio
 userId
 
 
-ROLES:
+### ROLES:
 name
 
-ROUTINES
+### ROUTINES
 exercises(array)
 id
 level
@@ -49,9 +47,7 @@ thumbnailUrl
 title
 user
 
-USERS:
-null
-(nulo)
+### USERS:
 genre
 height
 imc
