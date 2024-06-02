@@ -7,6 +7,11 @@ Actividades | Podrá indagar información acerca del establecimiento, interactua
 <b style="font-weight:normal;" id="docs-internal-guid-b4079889-7fff-5eaf-3f2c-4d5850bc56c8"><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 
 
+<b style="font-weight:normal;" id="docs-internal-guid-03dc82cc-7fff-e135-fc28-af7a17f83ce3"><div dir="ltr" style="margin-left:-8.25pt;" align="left">
+N° de Sprint | 02
+-- | --
+
+
 <b style="font-weight:normal;" id="docs-internal-guid-f4bccdf4-7fff-0c78-5d79-cf5099cd41cd"><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 Nomenclatura | User Story | Proyecto | Status
 -- | -- | -- | --
@@ -21,10 +26,32 @@ Nomenclatura | User Story | Proyecto | Status
 
 </div><br /></b>
 
+
+
 <b style="font-weight:normal;" id="docs-internal-guid-03dc82cc-7fff-e135-fc28-af7a17f83ce3"><div dir="ltr" style="margin-left:-8.25pt;" align="left">
 N° de Sprint | 02
 -- | --
 
+Responsabilidades | Pantalla de Activity inicial: presentación con login, y navegabilidad entre todas las activitys.CRUD funcional con persistencia de datosRevisar enunciado del Módulo de Programador de Aplicaciones MóvilesAgregar un botón para que lo redireccione a la aplicación web/Web institucional.Hacer hincapié en la documentación y registro correcto en GitHub de US, Sprint y WikiTienen que tomar la aplicación web y la aplicación móvil, verificar que tengan vinculación entre ellas, se tienen que complementar ambas.Si las dos aplicaciones no tienen relación entre sí, decidir en el equipo por cual de las dos se definen, y desarrollar la otra.
+Calendario | 20/05/2024 - 03/06/2024
+
+</div><br /><br /><br /><br /></b>N° de Sprint
+02
+Sprint Backlog
+
+
+Responsabilidades
+Pantalla de Activity inicial: presentación con login, y navegabilidad entre todas las activitys.
+CRUD funcional con persistencia de datos
+Revisar enunciado del [Módulo de Programador de Aplicaciones Móviles](https://acceso.ispc.edu.ar/mod/book/view.php?id=47053)
+Agregar un botón para que lo redireccione a la aplicación web/Web institucional.
+
+
+Hacer hincapié en la documentación y registro correcto en GitHub de US, Sprint y Wiki
+Tienen que tomar la aplicación web y la aplicación móvil, verificar que tengan vinculación entre ellas, se tienen que complementar ambas.
+Si las dos aplicaciones no tienen relación entre sí, decidir en el equipo por cual de las dos se definen, y desarrollar la otra.
+Calendario
+ 20/05/2024 - 03/06/2024
 
 </div><br /></b>
 
