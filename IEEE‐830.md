@@ -90,6 +90,15 @@ Sprint Backlog |  
 Responsabilidades | Pantalla de Activity inicial: presentación con login, y navegabilidad entre todas las activitys.CRUD funcional con persistencia de datosRevisar enunciado del Módulo de Programador de Aplicaciones MóvilesAgregar un botón para que lo redireccione a la aplicación web/Web institucional.Hacer hincapié en la documentación y registro correcto en GitHub de US, Sprint y WikiTienen que tomar la aplicación web y la aplicación móvil, verificar que tengan vinculación entre ellas, se tienen que complementar ambas.Si las dos aplicaciones no tienen relación entre sí, decidir en el equipo por cual de las dos se definen, y desarrollar la otra.
 Calendario | 20/05/2024 - 03/06/2024
 
+</div><br /></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-766fc644-7fff-57d9-ef82-eef4031fc722"><div dir="ltr" style="margin-left:36pt;" align="left">
+N° de Sprint | 02
+-- | --
+Sprint Backlog |  
+Responsabilidades | Pantalla de Activity inicial: presentación con login, y navegabilidad entre todas las activitys.CRUD funcional con persistencia de datosRevisar enunciado del Módulo de Programador de Aplicaciones MóvilesAgregar un botón para que lo redireccione a la aplicación web/Web institucional.Hacer hincapié en la documentación y registro correcto en GitHub de US, Sprint y WikiTienen que tomar la aplicación web y la aplicación móvil, verificar que tengan vinculación entre ellas, se tienen que complementar ambas.Si las dos aplicaciones no tienen relación entre sí, decidir en el equipo por cual de las dos se definen, y desarrollar la otra.
+Calendario | 20/05/2024 - 03/06/2024
+
 </div><br /></b>N° de Sprint
 02
 Sprint Backlog
