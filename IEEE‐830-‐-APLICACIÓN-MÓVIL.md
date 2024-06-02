@@ -27,15 +27,14 @@ Nomenclatura | User Story | Proyecto | Status
 </div><br /></b>
 
 
-
-<b style="font-weight:normal;" id="docs-internal-guid-03dc82cc-7fff-e135-fc28-af7a17f83ce3"><div dir="ltr" style="margin-left:-8.25pt;" align="left">
+<b style="font-weight:normal;" id="docs-internal-guid-a79b6d73-7fff-237b-9592-2e0b2004ca49"><br /><br /><div dir="ltr" style="margin-left:-8.25pt;" align="left">
 N° de Sprint | 02
 -- | --
-
+Sprint Backlog |  
 Responsabilidades | Pantalla de Activity inicial: presentación con login, y navegabilidad entre todas las activitys.CRUD funcional con persistencia de datosRevisar enunciado del Módulo de Programador de Aplicaciones MóvilesAgregar un botón para que lo redireccione a la aplicación web/Web institucional.Hacer hincapié en la documentación y registro correcto en GitHub de US, Sprint y WikiTienen que tomar la aplicación web y la aplicación móvil, verificar que tengan vinculación entre ellas, se tienen que complementar ambas.Si las dos aplicaciones no tienen relación entre sí, decidir en el equipo por cual de las dos se definen, y desarrollar la otra.
 Calendario | 20/05/2024 - 03/06/2024
 
-</div><br /><br /><br /><br /></b>N° de Sprint
+</div><br /><br /><br /><br /><br /><br /><br /></b>N° de Sprint
 02
 Sprint Backlog
 
@@ -52,6 +51,7 @@ Tienen que tomar la aplicación web y la aplicación móvil, verificar que tenga
 Si las dos aplicaciones no tienen relación entre sí, decidir en el equipo por cual de las dos se definen, y desarrollar la otra.
 Calendario
  20/05/2024 - 03/06/2024
+
 
 </div><br /></b>
 
