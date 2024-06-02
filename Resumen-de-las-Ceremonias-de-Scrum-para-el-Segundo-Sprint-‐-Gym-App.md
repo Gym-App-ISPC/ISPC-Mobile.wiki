@@ -1,6 +1,6 @@
 ## **Sprint 2**
 
-### **Sprint Planning**
+### **Sprint Planning (Planificación del Sprint)**
 
 - **Fecha:** 21/05/2024
 
