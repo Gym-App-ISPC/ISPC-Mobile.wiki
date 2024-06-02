@@ -25,26 +25,6 @@ Nomenclatura | User Story | Proyecto | Status
 N° de Sprint | 02
 -- | --
 
-Responsabilidades | Pantalla de Activity inicial: presentación con login, y navegabilidad entre todas las activitys.CRUD funcional con persistencia de datosRevisar enunciado del Módulo de Programador de Aplicaciones MóvilesAgregar un botón para que lo redireccione a la aplicación web/Web institucional.Hacer hincapié en la documentación y registro correcto en GitHub de US, Sprint y WikiTienen que tomar la aplicación web y la aplicación móvil, verificar que tengan vinculación entre ellas, se tienen que complementar ambas.Si las dos aplicaciones no tienen relación entre sí, decidir en el equipo por cual de las dos se definen, y desarrollar la otra.
-Calendario | 20/05/2024 - 03/06/2024
-
-</div><br /><br /><br /><br /></b>N° de Sprint
-02
-Sprint Backlog
-
-
-Responsabilidades
-Pantalla de Activity inicial: presentación con login, y navegabilidad entre todas las activitys.
-CRUD funcional con persistencia de datos
-Revisar enunciado del [Módulo de Programador de Aplicaciones Móviles](https://acceso.ispc.edu.ar/mod/book/view.php?id=47053)
-Agregar un botón para que lo redireccione a la aplicación web/Web institucional.
-
-
-Hacer hincapié en la documentación y registro correcto en GitHub de US, Sprint y Wiki
-Tienen que tomar la aplicación web y la aplicación móvil, verificar que tengan vinculación entre ellas, se tienen que complementar ambas.
-Si las dos aplicaciones no tienen relación entre sí, decidir en el equipo por cual de las dos se definen, y desarrollar la otra.
-Calendario
- 20/05/2024 - 03/06/2024
 
 </div><br /></b>
 
