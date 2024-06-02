@@ -1,3 +1,73 @@
+
+Modelo No Relacional
+
+Dado el tamaño del diagrama, se provee un link a Figma con el mismo y un link a un drive con todos los diagramas donde se puede encontrar también.
+
+
+La DB de gymApp Firebase se basa en un conjunto de colecciones en las que se encuentran:
+EXERCISES, MEALS, PLANES, PLANES COMPRADOS, ROLES, ROUTINES, USERS
+
+Campos utilizados en cada colección:
+EXERCISES:
+caloriesBurned
+description
+duration
+id
+reps
+sets
+thumbnailUrl
+title
+type
+videoUrl
+
+MEALS:
+id
+name
+
+PLANES:
+descripcion
+imagen
+nombre
+precio
+
+PLANES COMPRADOS:
+nombre
+planId
+precio
+userId
+
+
+ROLES:
+name
+
+ROUTINES
+exercises(array)
+id
+level
+muscleGroup
+thumbnailUrl
+title
+user
+
+USERS:
+null
+(nulo)
+genre
+height
+imc
+mail
+password
+role(mapa)
+weight
+weightGoal
+name-deprecado-
+lastname-deprecado-
+createdAt-deprecado-
+age-deprecado-
+
+Nuestra DB de Firebase se basó en la DB de la página web:
+referencia: [Link Figma - Modelo Relacional](https://www.figma.com/file/bqUxrwxBiMYcY1pWefEPMa/Untitled?type=whiteboard&node-id=0-1&t=cLRHTTy0dtKnUsz1-0)
+
 <b style="font-weight:normal;" id="docs-internal-guid-faa173fe-7fff-3d30-1422-9e941f1feff1"><h3 dir="ltr" style="line-height:1.2;margin-left: 102pt;margin-top:6pt;margin-bottom:3pt;"><span style="font-size:13.999999999999998pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Sprint 2</span></h3><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 Nomenclatura | User Story | Proyecto | Status
 -- | -- | -- | --
