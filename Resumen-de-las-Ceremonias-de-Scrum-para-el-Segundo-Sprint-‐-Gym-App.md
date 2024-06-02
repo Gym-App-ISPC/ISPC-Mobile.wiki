@@ -37,11 +37,11 @@
 
 
 
-#### **Daily Stand-Up (Reunión Diaria)**
+### **Daily Stand-Up (Reunión Diaria)**
 
 - **Fecha:** 25/05/2024
 
-- **Frecuencia:** Cada 3 días
+- **Frecuencia:** Cada 5 días
 - **Hora:** 21:00 PM
 - **Duración:** 15 minutos
 - **Asistentes:** Todo el equipo de desarrollo, Scrum Master
@@ -64,11 +64,13 @@
     - Problemas técnicos con el formulario de perfil.
     - Necesidad de recursos adicionales para el rebranding.
 
-#### **Última Daily Stand-Up (Reunión Diaria) Especial**
 
-- **Fecha:** 28/05/2024
+### **Última Daily Stand-Up (Reunión Diaria) Especial**
+
+- **Fecha:** 30/05/2024
+
 - **Hora:** 21:00 PM
-- **Frecuencia:** Cada 3 días
+- **Frecuencia:** Cada 5 días
 - **Asistentes:** Todo el equipo de desarrollo, Scrum Master
 - **Temas Tratados:**
   - **Qué nos falta?**
@@ -81,6 +83,43 @@
   - **Situación del compañero Franco:**
     - Se discutió que Franco dejó de cursar y su carga de trabajo fue redistribuida entre el equipo.
 
+### **Sprint Review (Revisión del Sprint)**
 
+- **Fecha:** 1/05/2024
+
+- **Asistentes:** Todo el equipo de desarrollo, Product Owner, Stakeholders
+- **Objetivo:** Revisar el trabajo completado durante el sprint y recibir feedback.
+- **Actividades:**
+  - Demostración de las nuevas funcionalidades implementadas en la app.
+  - Presentación de las correcciones y mejoras realizadas en la web.
+  - Feedback de los stakeholders sobre el rebranding y la funcionalidad del perfil.
+  - Discusión sobre el avance en la documentación y las tareas pendientes.
+  - **Resultados:**
+    - El rebranding de la web está parcialmente completo.
+    - El campo fotoURL se ha añadido exitosamente.
+    - El cálculo del IMC funciona correctamente en la app.
+    - Feedback positivo sobre la mejora en la navegabilidad y los botones.
+   - Carrito completado e implementado exitosament
+   - Eliminar cuenta funciona exitosamente
+  - Vista Home mejorada exitosamente
+
+
+### **Sprint Retrospective (Retrospectiva del Sprint)**
+
+- **Fecha:** 2/05/2024
+
+- **Asistentes:** Todo el equipo de desarrollo, Scrum Master
+- **Objetivo:** Reflexionar sobre el sprint terminado y planificar mejoras para el próximo sprint.
+- **Actividades:**
+  - **Qué salió bien?**
+    - La implementación del rebranding y el campo fotoURL.
+    - La corrección del cálculo del IMC y la mejora de la navegabilidad.
+  - **Qué puede mejorarse?**
+    - Mejora en la comunicación entre equipos para evitar problemas técnicos.
+    - Mejor gestión del tiempo para las tareas de documentación.
+  - **Acciones de mejora:**
+    - Establecer puntos de control más frecuentes para el rebranding.
+    - Asignar un recurso dedicado a la supervisión del formulario de perfil.
+    - Organizar talleres de formación sobre buenas prácticas de documentación.
 
 
