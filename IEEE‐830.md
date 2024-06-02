@@ -96,6 +96,16 @@ Calendario | 20/05/2024 - 03/06/2024
 
 </div><br /></b>N° de Sprint
 
+<b style="font-weight:normal;" id="docs-internal-guid-f260ef99-7fff-c177-d172-7226a945cc8e"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:18pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: 18pt;" aria-level="1"><h2 dir="ltr" style="line-height:1.2;margin-top:18pt;margin-bottom:4pt;" role="presentation"><span style="font-size:18pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Requerimientos Funcionales</span></h2></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+RF | Descripción | Proyecto
+-- | -- | --
+#RF8 | Registro y autenticación de usuarios. | App móvil
+#RF9 | La app debe diseñar e implementar una pantalla que contenga un formulario para ingresar el peso y la altura del usuario y un botón para calcular el IMC. | App móvil
+#RF10 | Visualización de rutinas de entrenamiento con descripciones y ejercicios. | App móvil
+#RF11 | Generación de planes de entrenamiento personalizados. | App móvil
+
+</div><br /></b>
+
 
 Link al drive:
 https://drive.google.com/drive/u/0/folders/15w-5sQoqZgnGMksR9EcKpN843RBAixo4
