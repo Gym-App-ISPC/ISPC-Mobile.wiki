@@ -79,7 +79,6 @@ Sprint Backlog |  
 Responsabilidades | Pantalla de Activity inicial: presentación con login, y navegabilidad entre todas las activitys.CRUD funcional con persistencia de datosRevisar enunciado del Módulo de Programador de Aplicaciones MóvilesAgregar un botón para que lo redireccione a la aplicación web/Web institucional.Hacer hincapié en la documentación y registro correcto en GitHub de US, Sprint y WikiTienen que tomar la aplicación web y la aplicación móvil, verificar que tengan vinculación entre ellas, se tienen que complementar ambas.Si las dos aplicaciones no tienen relación entre sí, decidir en el equipo por cual de las dos se definen, y desarrollar la otra.
 Calendario | 20/05/2024 - 03/06/2024
 </div><br /></b>
-<b style="font-weight:normal;" id="docs-internal-guid-f260ef99-7fff-c177-d172-7226a945cc8e"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:18pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: 18pt;" aria-level="1"><h2 dir="ltr" style="line-height:1.2;margin-top:18pt;margin-bottom:4pt;" role="presentation"><span style="font-size:18pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Requerimientos Funcionales</span></h2></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 
 <b style="font-weight:normal;" id="docs-internal-guid-eb943cfb-7fff-8f04-e958-d254ae81f91f"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:18pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: 18pt;" aria-level="1"><h2 dir="ltr" style="line-height:1.2;margin-top:18pt;margin-bottom:4pt;" role="presentation"><span style="font-size:18pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Requerimientos Funcionales</span></h2></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 RF | Descripción | Proyecto
@@ -90,6 +89,19 @@ RF | Descripción | Proyecto
 #RF11 | Generación de planes de entrenamiento personalizados. | App móvil
 
 </div><br /><br /></b>   
+
+<b style="font-weight:normal;" id="docs-internal-guid-9e56ee8b-7fff-2007-f0c0-a94c56a4d0a6"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:18pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: 18pt;" aria-level="1"><h2 dir="ltr" style="line-height:1.2;margin-top:18pt;margin-bottom:4pt;" role="presentation"><span style="font-size:18pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Requerimientos No Funcionales</span></h2></li></ol><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+RNF | Descripción | Proyecto
+-- | -- | --
+#RNF4 | Interfaz de usuario intuitiva y atractiva. | Web y móvil
+#RNF5 | Experiencia de usuario fluida y sin interrupciones. | Web y móvil
+#RNF6 | Validar el correo electrónico y la contraseña del usuario antes de crear la cuenta. | Web y móvil
+#RNF7 | Rendimiento rápido y tiempos de carga mínimos y Escalabilidad para manejar un gran número de usuarios. | Móvil
+#RNF8 | La app debe solicitar al usuario que ingrese su peso y altura en kg y calcular su índice de masa corporal (IMC) según la fórmula estándar. | Móvil
+#RNF9 | Compatibilidad con dispositivos móviles Android. | Móvil
+#RNF10 | Cumplimiento con las pautas de las tiendas de aplicaciones. | Móvil
+
+</div><br /></b>
 
 [LINK AL DRIVE](https://drive.google.com/drive/u/0/folders/15w-5sQoqZgnGMksR9EcKpN843RBAixo4)
 
