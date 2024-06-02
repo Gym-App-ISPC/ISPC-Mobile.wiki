@@ -83,6 +83,115 @@ Nomenclatura | User Story | Proyecto | Status
 #US08 | Como usuario quiero poder modificar y eliminar mi cuenta | APP | IN REVIEW
 
 </div><br /></b>
+<b style="font-weight:normal;" id="docs-internal-guid-766fc644-7fff-57d9-ef82-eef4031fc722"><div dir="ltr" style="margin-left:36pt;" align="left">
+N° de Sprint | 02
+-- | --
+Sprint Backlog |  
+Responsabilidades | Pantalla de Activity inicial: presentación con login, y navegabilidad entre todas las activitys.CRUD funcional con persistencia de datosRevisar enunciado del Módulo de Programador de Aplicaciones MóvilesAgregar un botón para que lo redireccione a la aplicación web/Web institucional.Hacer hincapié en la documentación y registro correcto en GitHub de US, Sprint y WikiTienen que tomar la aplicación web y la aplicación móvil, verificar que tengan vinculación entre ellas, se tienen que complementar ambas.Si las dos aplicaciones no tienen relación entre sí, decidir en el equipo por cual de las dos se definen, y desarrollar la otra.
+Calendario | 20/05/2024 - 03/06/2024
+
+</div><br /></b>N° de Sprint
+02
+Sprint Backlog
+
+
+Responsabilidades
+Pantalla de Activity inicial: presentación con login, y navegabilidad entre todas las activitys.
+CRUD funcional con persistencia de datos
+Revisar enunciado del [Módulo de Programador de Aplicaciones Móviles](https://acceso.ispc.edu.ar/mod/book/view.php?id=47053)
+Agregar un botón para que lo redireccione a la aplicación web/Web institucional.
+
+
+Hacer hincapié en la documentación y registro correcto en GitHub de US, Sprint y Wiki
+Tienen que tomar la aplicación web y la aplicación móvil, verificar que tengan vinculación entre ellas, se tienen que complementar ambas.
+Si las dos aplicaciones no tienen relación entre sí, decidir en el equipo por cual de las dos se definen, y desarrollar la otra.
+Calendario
+ 20/05/2024 - 03/06/2024
+
+
+Requerimientos Funcionales
+
+RF
+Descripción
+Proyecto
+#RF1
+Registro y autenticación de usuarios.
+Web
+#RF2
+Visualización de clases disponibles
+Web
+#RF3
+La web debe permitir realizar la suscripción de planes de entrenamiento
+Web
+#RF4
+Pago de plan de suscripción con pasarela de pago funcional
+Web
+#RF5
+Web responsiva para diferentes dispositivos
+Web
+#RF6
+Formulario de contacto funcional
+Web
+#RF7
+Panel de administrador funcional
+Web
+#RF8
+Registro y autenticación de usuarios.
+App móvil
+#RF9
+La app debe diseñar e implementar una pantalla que contenga un formulario para ingresar el peso y la altura del usuario y un botón para calcular el IMC.
+App móvil
+#RF10
+Visualización de rutinas de entrenamiento con descripciones y ejercicios.
+App móvil
+#RF11
+Generación de planes de entrenamiento personalizados.
+App móvil
+
+
+
+
+
+
+
+
+Requerimientos No Funcionales
+
+
+RNF
+Descripción
+Proyecto
+#RNF1
+Rendimiento rápido y seguro del sistema E-commerce
+web
+#RNF2
+Fácil búsqueda y suscripción a planes de entrenamiento
+Web
+#RNF3
+Panel de administrador fácil de usar
+Web
+#RNF4
+Interfaz de usuario intuitiva y atractiva.
+Web y móvil
+#RNF5
+Experiencia de usuario fluida y sin interrupciones.
+Web y móvil
+#RNF6
+Validar el correo electrónico y la contraseña del usuario antes de crear la cuenta.
+Web y móvil
+#RNF7
+Rendimiento rápido y tiempos de carga mínimos y Escalabilidad para manejar un gran número de usuarios.
+Móvil
+#RNF8
+La app debe solicitar al usuario que ingrese su peso y altura en kg y calcular su índice de masa corporal (IMC) según la fórmula estándar.
+Móvil
+#RNF9
+Compatibilidad con dispositivos móviles Android.
+Móvil
+#RNF10
+Cumplimiento con las pautas de las tiendas de aplicaciones.
+Móvil
+
 Link al drive:
 https://drive.google.com/drive/u/0/folders/15w-5sQoqZgnGMksR9EcKpN843RBAixo4
 
