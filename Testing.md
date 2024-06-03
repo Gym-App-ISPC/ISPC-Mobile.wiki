@@ -61,7 +61,11 @@ public class SampleTest {
   }
 }
 
-
+## Reporte de Bugs:
+### Id GAB-1
+**Título:** Registro crashea al enviar el form a pesar de que se ingresar datos inválidos en los campos.
+**Descripción:** Crashea al ingresar datos inválidos y enviar el form de registro
+**Repro:**
 Precondiciones: Como ususario sin credenciales, en la vista de inicio de la app. sin estar logueado
 1. Hacer click en registrar
 2. Ingresar en el campo email 2 letras: "ff"
@@ -69,3 +73,17 @@ Precondiciones: Como ususario sin credenciales, en la vista de inicio de la app.
 4. Ingresar una contraseña de 1 letra y 1 numero en el confirmar contraseña
 5. Hacer click en el botón "Registrarme"
 
+**Resultado esperado:**
+- No debería permitir enviar el form si los datos ingresados son inválidos
+- Debería notificar ue la contraseña en inválida y por qué
+- Si Falla el envío del form debería permitir volver a cargar los datos en el form
+- No debería quedar cargando indefinidamente una vez que se envío el form con datos inválidos
+
+**Resultado obtenido:** 
+Se ingresa un dato inválido, el campo notifica que es inválido y al completar el resto de los campos y enviar, notifica que falló pero se cargando el modal por tiempo indeterminado y no deja volver a cargar los datos.}
+
+Severidad: Alta
+
+Ambiente: Testing. $a pixel $a API 33
+
+Evidencia: ![BUG Registro datos inválidos](https://drive.google.com/file/d/13pVuuaY3nYU9V954q5XBC2SO8fADVCab/view?usp=sharing)
