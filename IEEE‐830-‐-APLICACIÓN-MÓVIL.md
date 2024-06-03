@@ -7,9 +7,9 @@ Actividades | Podrá indagar información acerca del establecimiento, interactua
 <b style="font-weight:normal;" id="docs-internal-guid-b4079889-7fff-5eaf-3f2c-4d5850bc56c8"><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 
 
-<b style="font-weight:normal;" id="docs-internal-guid-03dc82cc-7fff-e135-fc28-af7a17f83ce3"><div dir="ltr" style="margin-left:-8.25pt;" align="left">
-N° de Sprint | 02
--- | --
+# <b style="font-weight:normal;" id="docs-internal-guid-03dc82cc-7fff-e135-fc28-af7a17f83ce3"><div dir="ltr" style="margin-left:-8.25pt;" align="left">
+# N° de Sprint | 02
+# -- | --
 
 
 <b style="font-weight:normal;" id="docs-internal-guid-f4bccdf4-7fff-0c78-5d79-cf5099cd41cd"><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
