@@ -1,0 +1,1 @@
+[Otros bugs](https://docs.google.com/document/d/13e_Rq65SCt4E8JUaeNanqxoLJhIRVnTbvE02AZjr_B0/edit?usp=sharing)
