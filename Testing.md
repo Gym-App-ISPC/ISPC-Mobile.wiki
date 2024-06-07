@@ -89,3 +89,5 @@ Ambiente: Testing. $a pixel $a API 33
 Evidencia: ![BUG Registro datos inválidos](https://drive.google.com/file/d/13pVuuaY3nYU9V954q5XBC2SO8fADVCab/view?usp=sharing) 
 ![image](https://github.com/Gym-App-ISPC/ISPC-Mobile/assets/33405220/66b90bb8-fc65-473d-8c74-337b770a7842)
 
+
+[Otros bugs](https://docs.google.com/document/d/13e_Rq65SCt4E8JUaeNanqxoLJhIRVnTbvE02AZjr_B0/edit?usp=sharing)
