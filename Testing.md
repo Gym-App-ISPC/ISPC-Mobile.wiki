@@ -92,4 +92,4 @@ Evidencia: ![BUG Registro datos inválidos](https://drive.google.com/file/d/13pV
 [video](https://drive.google.com/file/d/1nFpAQkpRy9CdMBdzBPoNz8J4sZb058X8/view?usp=sharing)
 
 
-# ## [Otros bugs](https://docs.google.com/document/d/13e_Rq65SCt4E8JUaeNanqxoLJhIRVnTbvE02AZjr_B0/edit?usp=sharing)
+## [Otros bugs](https://docs.google.com/document/d/13e_Rq65SCt4E8JUaeNanqxoLJhIRVnTbvE02AZjr_B0/edit?usp=sharing)
